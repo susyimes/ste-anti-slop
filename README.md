@@ -144,6 +144,19 @@ ste-anti-slop/
 
 ---
 
+## 和 i-have-adhd 什么关系？
+
+**不高度重合，互补。**
+
+| | i-have-adhd | ste-anti-slop |
+|---|---|---|
+| 管什么 | 读/执行结构：先行动、编号、少跑题 | 去 AI 文风：套话、营销词、一词一义 |
+| 一句话 | 别把答案埋中间 | 别写成宣传册 |
+
+完整对比（优缺点、何时叠用）：**[docs/vs-i-have-adhd.md](./docs/vs-i-have-adhd.md)**
+
+---
+
 ## License
 
 MIT
