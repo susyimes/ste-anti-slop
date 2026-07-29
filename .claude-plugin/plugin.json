@@ -1,0 +1,9 @@
+{
+  "name": "ste-anti-slop",
+  "version": "0.1.0",
+  "description": "Strip AI slop from text with ASD-STE100 (1986 aircraft maintenance English) rules. Manual invocation only.",
+  "author": {
+    "name": "susyimes",
+    "url": "https://github.com/susyimes"
+  }
+}

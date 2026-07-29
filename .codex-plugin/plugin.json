@@ -1,0 +1,37 @@
+{
+  "name": "ste-anti-slop",
+  "version": "0.1.0",
+  "description": "Strip AI slop with ASD-STE100 style rules: one term one meaning, short sentences, no marketing fluff. Manual invoke only.",
+  "author": {
+    "name": "susyimes",
+    "url": "https://github.com/susyimes"
+  },
+  "homepage": "https://github.com/susyimes/ste-anti-slop",
+  "repository": "https://github.com/susyimes/ste-anti-slop",
+  "license": "MIT",
+  "keywords": [
+    "anti-slop",
+    "ste",
+    "asd-ste100",
+    "writing",
+    "skills",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "STE Anti-Slop",
+    "shortDescription": "Strip AI slop (manual only)",
+    "longDescription": "Rewrite docs, PRs, error messages, and agent drafts with ASD-STE100 inspired rules. Short sentences, one term one meaning, no marketing fluff. Does not auto-invoke.",
+    "developerName": "susyimes",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions"
+    ],
+    "websiteURL": "https://github.com/susyimes/ste-anti-slop",
+    "defaultPrompt": [
+      "Use $ste-anti-slop on the text below.",
+      "Strip AI slop. Keep facts, terms, code, and links.",
+      "Audit then rewrite with STE-style rules."
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "name": "ste-anti-slop",
+  "description": "Strip AI slop with ASD-STE100 style rules. Manual invocation only."
+}

@@ -4,11 +4,13 @@ description: >
   Manual invocation only. Strip AI slop from text with ASD-STE100 style rules.
   Use only when the user explicitly invokes $ste-anti-slop in Codex,
   /ste-anti-slop in Grok or Claude Code, or asks to load this skill by name or path.
+  Do not auto-invoke for ordinary writing, polish, or docs.
 disable-model-invocation: true
 user-invocable: true
 metadata:
   short-description: "去 AI 味（仅手动 /ste-anti-slop）"
   source: "Vusal Ismayilov · ASD-STE100 · 1986 aircraft maintenance manual"
+  version: "0.1.0"
 ---
 
 # 去 AI 味（STE Anti-Slop）

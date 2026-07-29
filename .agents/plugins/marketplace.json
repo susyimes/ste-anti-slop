@@ -1,0 +1,21 @@
+{
+  "name": "ste-anti-slop",
+  "interface": {
+    "displayName": "STE Anti-Slop"
+  },
+  "plugins": [
+    {
+      "name": "ste-anti-slop",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/susyimes/ste-anti-slop.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

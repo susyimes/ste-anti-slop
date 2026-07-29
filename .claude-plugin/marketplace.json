@@ -1,0 +1,17 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "ste-anti-slop",
+  "description": "Strip AI slop with ASD-STE100 style rules. Manual invoke only.",
+  "owner": {
+    "name": "susyimes",
+    "url": "https://github.com/susyimes"
+  },
+  "plugins": [
+    {
+      "name": "ste-anti-slop",
+      "description": "去 AI 味：STE 规则改写/审校。默认不自动触发。",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
