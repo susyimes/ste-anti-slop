@@ -7,6 +7,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/github/license/susyimes/ste-anti-slop?style=flat" alt="License"></a>
   <a href="https://github.com/susyimes/ste-anti-slop"><img src="https://img.shields.io/github/stars/susyimes/ste-anti-slop?style=flat" alt="Stars"></a>
+  <a href="./COMPARISON.md"><img src="https://img.shields.io/badge/vs-i--have--adhd-blue?style=flat" alt="Comparison"></a>
 </p>
 
 Agent skill：去掉文本里的 **AI 味**（AI slop）。  
@@ -15,6 +16,30 @@ Agent skill：去掉文本里的 **AI 味**（AI slop）。
 
 兼容：**Claude Code** · **Codex** · **Grok**  
 默认 **不自动触发**，只认显式调用。
+
+---
+
+## 对比清单：vs [i-have-adhd](https://github.com/ayghri/i-have-adhd)
+
+两仓库都改 agent 输出，**不高度重合**，是 **互补**。
+
+| | **i-have-adhd** | **ste-anti-slop**（本仓库） |
+|---|---|---|
+| **要解决什么** | 读起来费劲：答案埋中间、步骤乱、跑题 | 写得像 AI：套话、营销词、同义轮换、空话 |
+| **输出像什么** | 行动优先、编号步骤、少枝节、进度可见 | 短句、一词一义、可检查事实、像维修手册 |
+| **典型触发** | 「步骤拆开 / ADHD 友好」；可 always-on | 显式 `/ste-anti-slop` 或 `$ste-anti-slop`；默认 **不** 自动上 |
+| **规则来源** | 可读性 / 执行导向 | ASD-STE100（1986 维修文档英语）精神 |
+| **最适合** | 调试步骤、操作清单、长回复收束 | README / PR / 错误信息 / 技术文档去 slop |
+| **不适合** | 长篇论述、散文式解释（易过度清单） | 广告、故事、品牌文案（会写死） |
+| **一句话** | 别把答案埋中间 | 别写成宣传册 |
+
+| 场景 | 用哪个 |
+|---|---|
+| 「别绕，告诉我下一步」 | i-have-adhd |
+| 「这段 README / PR 太 AI」 | ste-anti-slop |
+| 步骤清楚 + 文案不像 AI | 可叠用（先去 slop 再收步骤，或反过来） |
+
+优缺点、重合/不重合细节 → **[COMPARISON.md](./COMPARISON.md)**（仓库根目录）
 
 ---
 
@@ -130,30 +155,18 @@ Copy-Item -Recurse $env:TEMP\ste-anti-slop-repo\skills\ste-anti-slop $env:USERPR
 
 ```
 ste-anti-slop/
-├── .claude-plugin/          # Claude marketplace
-├── .codex-plugin/           # Codex plugin
-├── .agents/plugins/         # Codex marketplace list
-├── skills/ste-anti-slop/    # 实际 skill
+├── COMPARISON.md            # vs i-have-adhd（根目录）
+├── INSTALL.md
+├── README.md
+├── .claude-plugin/
+├── .codex-plugin/
+├── .agents/plugins/
+├── skills/ste-anti-slop/
 │   ├── SKILL.md
 │   ├── agents/openai.yaml
 │   └── references/
-├── INSTALL.md
-├── README.md
 └── LICENSE
 ```
-
----
-
-## 和 i-have-adhd 什么关系？
-
-**不高度重合，互补。**
-
-| | i-have-adhd | ste-anti-slop |
-|---|---|---|
-| 管什么 | 读/执行结构：先行动、编号、少跑题 | 去 AI 文风：套话、营销词、一词一义 |
-| 一句话 | 别把答案埋中间 | 别写成宣传册 |
-
-完整对比（优缺点、何时叠用）：**[docs/vs-i-have-adhd.md](./docs/vs-i-have-adhd.md)**
 
 ---
 

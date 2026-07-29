@@ -62,7 +62,7 @@
 
 - 不管 ADHD 阅读节奏（不会自动「先写下一步」）  
 - `strict` 档会偏硬，别乱用在创意文案  
-- Grok 侧仍多依赖 clone / copy（见 [INSTALL.md](../INSTALL.md)）  
+- Grok 侧仍多依赖 clone / copy（见 [INSTALL.md](./INSTALL.md)）  
 
 ---
 
@@ -101,8 +101,8 @@ codex plugin marketplace add susyimes/ste-anti-slop --ref main
 codex plugin add ste-anti-slop@ste-anti-slop
 ```
 
-详见 [INSTALL.md](../INSTALL.md) 与 [README.md](../README.md)。
+详见 [INSTALL.md](./INSTALL.md) 与 [README.md](./README.md)。
 
 ---
 
-*整理自会话旁注（btw）中对两仓库作用的对比；表述以本仓库为准。i-have-adhd 为独立项目，版权与行为以其仓库为准。*
+*i-have-adhd 为独立项目，版权与行为以其仓库为准。*
