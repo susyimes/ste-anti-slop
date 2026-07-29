@@ -1,0 +1,7 @@
+interface:
+  display_name: "STE Anti-Slop"
+  short_description: "手动清理 AI 套话、空词和宣传腔，保留事实与术语"
+  default_prompt: "使用 $ste-anti-slop 清理下面文本的 AI 味，并保留事实、术语、代码和链接。"
+
+policy:
+  allow_implicit_invocation: false
